@@ -1,0 +1,11 @@
+{
+  "frame_id": "panda_link0",
+  "pick_xy": [
+    0.47883033147323695,
+    -0.19784876742293936
+  ],
+  "surface_z_m": 0.04998624803455062,
+  "top_points": 2386,
+  "method": "HSV red component + RGB-D top face; known 0.05 m cube",
+  "stamp_s": 9.300000485
+}

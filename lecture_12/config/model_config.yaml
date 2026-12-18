@@ -1,0 +1,23 @@
+device: cuda
+precision: float32
+yolo:
+  library: ultralytics==8.3.228
+  checkpoint: yolo11n.pt
+  sha256: 0ebbc80d4a7680d14987a577cd21342b65ecfd94632bd9a8da63ae6417644ee1
+  image_size: 640
+  confidence: 0.20
+  iou: 0.45
+  tracker: bytetrack.yaml
+grounding:
+  library: transformers==4.57.1
+  checkpoint: IDEA-Research/grounding-dino-tiny
+  revision: a2bb814dd30d776dcf7e30523b00659f4f141c71
+  disable_custom_kernels: true
+  shortest_edge: 480
+  longest_edge: 640
+  box_threshold: 0.25
+  text_threshold: 0.20
+  default_prompt: a cup. a bottle. a red block.
+sam3:
+  status: not_executed_gated_checkpoint_HTTP_401
+  official_checkpoint: facebook/sam3

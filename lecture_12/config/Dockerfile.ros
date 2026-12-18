@@ -1,0 +1,5 @@
+FROM lecture11-ros:jazzy
+USER root
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    ros-jazzy-vision-msgs ros-jazzy-tf2-geometry-msgs python3-tk fonts-noto-cjk \
+    && rm -rf /var/lib/apt/lists/*

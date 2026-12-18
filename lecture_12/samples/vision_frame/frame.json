@@ -1,0 +1,49 @@
+{
+  "stamp_ns": 9933333851,
+  "sim_time_s": 9.933333851,
+  "receive_elapsed_s": 9.307780097005889,
+  "receive_wall_unix_s": 1794469414.7964313,
+  "frame_id": "wrist_camera_optical_frame",
+  "rgb_encoding": "rgb8",
+  "depth_encoding": "32FC1",
+  "width": 640,
+  "height": 480,
+  "rgb_step": 1920,
+  "rgb_data_bytes": 921600,
+  "depth_data_bytes": 1228800,
+  "k": [
+    480.00002980232307,
+    0.0,
+    320.0,
+    0.0,
+    480.00002980232307,
+    240.0,
+    0.0,
+    0.0,
+    1.0
+  ],
+  "d": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "camera_info_stamp_ns": 9933333851,
+  "depth_stamp_ns": 9933333851,
+  "depth_definition": "DistanceToImagePlane: optical Z, meters",
+  "base_from_camera": {
+    "translation": [
+      0.3621221080024698,
+      -1.0101904310018817e-07,
+      0.5491939184419687
+    ],
+    "quaternion_xyzw": [
+      0.9999992187496801,
+      -9.18304238459034e-07,
+      -0.001249999674478744,
+      1.1513400355507324e-09
+    ],
+    "stamp_ns": 9933333851
+  }
+}

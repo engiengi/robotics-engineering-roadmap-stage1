@@ -1,0 +1,25 @@
+stage_meters_per_unit: 1.0
+usd_optics_conversion: raw_usd_value = millimeters / (100 * stage_meters_per_unit)
+wrist:
+  prim: /World/Franka/panda_hand/WristCamera
+  xyz_from_hand_m: [0.055, 0.0, 0.04]
+  optical_quaternion_xyzw_from_hand: [0, 0, 0, 1]
+  usd_camera_quaternion_xyzw_from_hand: [1, 0, 0, 0]
+  horizontal_aperture_mm: 24
+  vertical_aperture_mm: 18
+  focal_length_mm: 18
+  resolution: [640, 480]
+  frame_skip: 3
+  physics_hz: 60
+  nominal_sim_camera_hz: 15
+  distortion: ideal_pinhole_D_zero
+fov_comparison_focal_mm: [12, 18, 26]
+resolution_comparison_same_aspect_and_fov: [[320,240], [640,480], [1280,960]]
+external:
+  prim: /World/ExternalCamera
+  eye_m: [1.1, 0.85, 0.95]
+  look_at_m: [0.4, 0.0, 0.06]
+  focal_length_mm: 24
+  horizontal_aperture_mm: 24
+  vertical_aperture_mm: 18
+  resolution: [640, 480]

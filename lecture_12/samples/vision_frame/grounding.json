@@ -1,0 +1,56 @@
+{
+  "model": "grounding",
+  "prompt": "a cup. a bottle. a red block.",
+  "boxes": [
+    {
+      "xyxy": [
+        434.8191833496094,
+        319.68115234375,
+        499.188232421875,
+        381.069091796875
+      ],
+      "score": 0.9000287055969238,
+      "label": "a red block",
+      "class_id": -1
+    },
+    {
+      "xyxy": [
+        397.7407531738281,
+        95.48854064941406,
+        520.4959716796875,
+        197.0489044189453
+      ],
+      "score": 0.7454756498336792,
+      "label": "a cup",
+      "class_id": -1
+    },
+    {
+      "xyxy": [
+        233.5578155517578,
+        206.7523651123047,
+        366.8524169921875,
+        419.3519592285156
+      ],
+      "score": 0.6623327732086182,
+      "label": "a bottle",
+      "class_id": -1
+    }
+  ],
+  "original_size_wh": [
+    640,
+    480
+  ],
+  "tensor_size_hw": [
+    480,
+    640
+  ],
+  "preprocess_ms": 4.3094640132039785,
+  "inference_ms": 108.18587499670684,
+  "postprocess_ms": 0.7137270295061171,
+  "total_ms": 113.2191619835794,
+  "fps_processing": 8.832427148198057,
+  "gpu_peak_allocated_mb": 1148.610048,
+  "threshold": 0.25,
+  "box_coordinates": "original image pixels xyxy",
+  "iteration": 29
+}

@@ -1,0 +1,30 @@
+{
+  "name": "02_04_example_verify_your_robot",
+  "rate_hz": 100,
+  "hardware_readback_pending": true,
+  "axes": [
+    {
+      "wire_axis": 0,
+      "node_label": "0x02",
+      "amplitude_deg": 120,
+      "min_deg": -180,
+      "max_deg": 180,
+      "velocity_deg_s": 50,
+      "acceleration_deg_s2": 80
+    },
+    {
+      "wire_axis": 2,
+      "node_label": "0x04",
+      "amplitude_deg": -60,
+      "min_deg": -75,
+      "max_deg": 75,
+      "velocity_deg_s": 50,
+      "acceleration_deg_s2": 80
+    }
+  ],
+  "hold_seconds": 1.0,
+  "start_hold_seconds": 2.0,
+  "end_hold_seconds": 2.0,
+  "max_state_age_ms": 100,
+  "max_initial_reference_error_deg": 5
+}

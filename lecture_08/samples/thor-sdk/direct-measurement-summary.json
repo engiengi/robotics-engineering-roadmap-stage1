@@ -1,0 +1,51 @@
+{
+  "trial": "trial04-large-B",
+  "source": "Unsmoothed acquired samples, no time shifting. Commands held until next actual publish; feedback recv_monotonic_ns clock.",
+  "duration_s": 25.900000000000002,
+  "axes": {
+    "0x02": {
+      "samples": 25900,
+      "range_deg": [
+        -122.5843283551836,
+        112.75809719631228
+      ],
+      "pcm_ref_rmse_deg": 1.4017412031865233,
+      "pcm_ref_peak_error_deg": 2.4064190785680637,
+      "program_target_rmse_deg": 1.4613267646481893,
+      "peak_current_a": 0.47000000000000003,
+      "bus_voltage_range": [
+        24.11,
+        24.23
+      ],
+      "invalid_rows": 0,
+      "fault_rows": 0,
+      "max_acquisition_gap_ms": 1.331677
+    },
+    "0x04": {
+      "samples": 25900,
+      "range_deg": [
+        -45.435555585421625,
+        66.23392215531192
+      ],
+      "pcm_ref_rmse_deg": 2.7339807965658953,
+      "pcm_ref_peak_error_deg": 4.526366362967451,
+      "program_target_rmse_deg": 2.7646836043543703,
+      "peak_current_a": 0.56,
+      "bus_voltage_range": [
+        24.38,
+        24.54
+      ],
+      "invalid_rows": 0,
+      "fault_rows": 0,
+      "max_acquisition_gap_ms": 1.331677
+    }
+  },
+  "command_interval_ms": {
+    "median": 9.999927,
+    "p99": 10.22581941,
+    "max": 11.188049
+  },
+  "holding_feedback_rows": 0,
+  "wkc_not_3_rows": 0,
+  "supervisor_clamped_rows": 0
+}

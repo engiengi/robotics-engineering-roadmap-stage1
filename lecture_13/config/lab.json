@@ -1,0 +1,22 @@
+{
+  "sensor_height_m": 0.20,
+  "corridor_width_m": 1.50,
+  "background_front_distance_m": 3.00,
+  "box_front_distance_m": 1.00,
+  "box_width_m": 0.30,
+  "box_depth_m": 0.20,
+  "scenarios": {"empty": 0.0, "low_box": 0.05, "tall_box": 0.35},
+  "profile_2d": "Example_Rotary_2D",
+  "profile_3d": "Example_Rotary",
+  "scan_rate_hz": 10.0,
+  "frame_id": "base_scan",
+  "domain_id": 113,
+  "warmup_scans": 10,
+  "saved_scans": 10,
+  "front_half_angle_deg": 5.0,
+  "front_distance_tolerance_m": 0.04,
+  "roi_x_tolerance_m": 0.025,
+  "roi_floor_exclusion_m": 0.005,
+  "minimum_box_points": 3,
+  "minimum_azimuth_coverage_deg": 350.0
+}

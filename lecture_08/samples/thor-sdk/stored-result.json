@@ -1,0 +1,107 @@
+{
+  "started_utc": "2026-12-11T02:01:32.332171+00:00",
+  "sdk": "367f94015c",
+  "actual_measurement": true,
+  "kind": "stored_motion",
+  "slot": 7,
+  "initial_deg": {
+    "0": -7.276564230387887,
+    "2": 14.98284639731254
+  },
+  "catalog": {
+    "motions": [
+      {
+        "id": 1,
+        "name": "(이름 없음 — 로봇에 적재된 슬롯 1)",
+        "memo_json": ""
+      },
+      {
+        "id": 3,
+        "name": "(이름 없음 — 로봇에 적재된 슬롯 3)",
+        "memo_json": ""
+      },
+      {
+        "id": 4,
+        "name": "(이름 없음 — 로봇에 적재된 슬롯 4)",
+        "memo_json": ""
+      },
+      {
+        "id": 5,
+        "name": "(이름 없음 — 로봇에 적재된 슬롯 5)",
+        "memo_json": ""
+      },
+      {
+        "id": 6,
+        "name": "(이름 없음 — 로봇에 적재된 슬롯 6)",
+        "memo_json": ""
+      },
+      {
+        "id": 7,
+        "name": "(이름 없음 — 로봇에 적재된 슬롯 7)",
+        "memo_json": ""
+      }
+    ],
+    "library_dir": "",
+    "frozen": false,
+    "revision": null,
+    "digest": null,
+    "issues": [
+      "motion_dir와 catalog_manifest가 모두 비어 있습니다."
+    ]
+  },
+  "before": {
+    "stamp_ns": 1796954492390495311,
+    "contract_active": true,
+    "active": false,
+    "current_motion_id": 0,
+    "pvector_index": 255,
+    "queue_count": 0,
+    "queue_capacity": 1,
+    "last_err": 17,
+    "accept_seq": 0,
+    "age_ms": 245,
+    "primary_state": 5,
+    "physical_idle": true,
+    "recovery_required": false,
+    "boot_id": 1358235528,
+    "request_id": 0,
+    "active_request_id": 0,
+    "highest_seen_request_id": 0,
+    "active_motion_id": 0,
+    "decision_seq": 0,
+    "last_decided_request_id": 0,
+    "last_decided_motion_id": 0,
+    "last_decision": 0,
+    "last_decision_reason": 0,
+    "last_rejected_request_id": 0,
+    "last_rejected_motion_id": 0,
+    "reject_seq": 0,
+    "busy_drop_count": 0
+  },
+  "request_monotonic_ns": 5388336801680,
+  "request_utc": "2026-12-11T02:01:32.419919+00:00",
+  "play_result": {
+    "status": 0,
+    "status_name": "SUCCEEDED",
+    "completed_count": 1,
+    "requested": 1,
+    "detail": "PCM이 motion-slot의 aggregate completion을 명시적으로 확인했습니다.",
+    "boot_id": 1358235528,
+    "request_id": 1,
+    "active_request_id": 1,
+    "highest_seen_request_id": 1,
+    "primary_state": 4,
+    "active_motion_id": 7,
+    "physical_idle": true,
+    "recovery_required": false,
+    "decision_seq": 1,
+    "decided_request_id": 1,
+    "decided_motion_id": 7,
+    "decision": 0,
+    "decision_reason": 0,
+    "context_available": true
+  },
+  "success": true,
+  "finished_utc": "2026-12-11T02:01:59.994219+00:00",
+  "feedback_axis_rows": 55078
+}

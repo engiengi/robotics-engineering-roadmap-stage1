@@ -1,0 +1,92 @@
+schema_version: 1
+ros_distribution: jazzy
+domain_id: 111
+rmw: rmw_fastrtps_cpp
+transport: UDPv4
+simulation:
+  robot_prim: /World/Franka
+  camera_prim: /World/Franka/panda_hand/WristCamera
+  physics_hz: 60
+  home_arm_rad: [0.0, -0.785398, 0.0, -2.356194, 0.0, 1.570796, 0.785398]
+  home_fingers_m: [0.04, 0.04]
+  camera_resolution: [640, 480]
+  camera_frame_skip: 3
+  nominal_camera_sim_hz: 15
+topics:
+  /gripper_command:
+    type: sensor_msgs/msg/JointState
+    publisher: lecture11_moveit_experiment
+    subscriber: Isaac ROS_Gripper/Command
+    names: [panda_finger_joint1, panda_finger_joint2]
+    unit: meter
+    note: Separate hand commands used by the --pick-lift scene.
+  /joint_states:
+    type: sensor_msgs/msg/JointState
+    publisher: Isaac ROS_Joints/JointState
+    observed_publisher_node: /_World_ROS_Joints_JointState
+    publisher_qos: {reliability: reliable, durability: volatile}
+    subscribers: [lecture11_joint_monitor, topic_based_ros2_control, robot_state_publisher, move_group, lecture11_moveit_experiment]
+    note: Native Isaac feedback is the sole publisher; no second broadcaster on this topic.
+    units: {panda_joint1_to_7: 'rad, rad/s, N*m', panda_finger_joint1_to_2: 'm, m/s, N'}
+  /joint_command:
+    type: sensor_msgs/msg/JointState
+    publishers: [lecture11_joint_command_demo, topic_based_ros2_control]
+    observed_moveit_publisher_node: /topic_based_ros2_control_PandaFakeSystem
+    observed_isaac_subscriber_node: /_World_ROS_Joints_Command
+    subscribers: [Isaac ROS_Joints/Command, lecture11_joint_monitor]
+    note: Stop the complete MoveIt launch before direct demo; controller inactive alone does not stop TopicBasedSystem writes.
+  /clock:
+    type: rosgraph_msgs/msg/Clock
+    publisher: Isaac ROS_Joints/Clock
+    observed_publisher_node: /_World_ROS_Joints_Clock
+    subscribers: [all use_sim_time nodes]
+  /wrist_camera/image_raw:
+    type: sensor_msgs/msg/Image
+    publisher: Isaac ROS_Camera/RGB
+    observed_publisher_node: /_Render_PostProcess_SDGPipeline_Replicator_01_NodeWriterWriter
+    publisher_qos: {reliability: reliable, durability: volatile}
+    subscribers: [lecture11_camera_viewer, rosbag2_recorder]
+    frame_id: wrist_camera_optical_frame
+    subscriber_qos: {reliability: best_effort, durability: volatile, depth: 5}
+  /wrist_camera/camera_info:
+    type: sensor_msgs/msg/CameraInfo
+    publisher: Isaac ROS_Camera/CameraInfo
+    observed_publisher_node: /_Render_PostProcess_SDGPipeline_Replicator_01_NodeWriterWriter_01
+    subscribers: [lecture11_camera_viewer, rosbag2_recorder]
+    frame_id: wrist_camera_optical_frame
+  /tf:
+    type: tf2_msgs/msg/TFMessage
+    publisher: robot_state_publisher
+    subscribers: [move_group, rviz2]
+  /tf_static:
+    type: tf2_msgs/msg/TFMessage
+    publishers: [robot_state_publisher, world_to_base]
+    subscribers: [move_group, rviz2]
+    durability: transient_local
+  /display_planned_path:
+    type: moveit_msgs/msg/DisplayTrajectory
+    publishers: [move_group, lecture11_moveit_experiment]
+    subscribers: [rviz2]
+actions:
+  /execute_trajectory:
+    type: moveit_msgs/action/ExecuteTrajectory
+    server: move_group
+    clients: [rviz2, lecture11_moveit_experiment]
+  /panda_arm_controller/follow_joint_trajectory:
+    type: control_msgs/action/FollowJointTrajectory
+    server: panda_arm_controller
+    client: move_group
+frames:
+  root: world
+  base: panda_link0
+  wrist: panda_hand
+  optical: wrist_camera_optical_frame
+  world_to_base_xyz_rpy: [0, 0, 0, 0, 0, 0]
+  hand_to_optical_xyz_rpy: [0.055, 0, 0.04, 0, 0, 0]
+  pick_lift_hand_to_optical_xyz_rpy: [0.055, 0, 0.04, 0, -0.6108652382, 0]
+  note: USD camera uses -Z forward/+Y up; ROS optical uses +Z forward/+Y down. USD Rx(pi) produces ROS optical identity relative to hand.
+observed_graph:
+  date: '2026-11-11'
+  full_node_list: data/final_diagnostics/nodes_all.txt
+  full_endpoints_and_qos: data/final_diagnostics
+  note: Leading underscore Isaac nodes are hidden in default node list; generated Replicator and RViz names may change at restart.

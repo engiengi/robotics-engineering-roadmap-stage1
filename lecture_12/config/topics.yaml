@@ -1,0 +1,21 @@
+domain_id: 112
+base_frame: panda_link0
+optical_frame: wrist_camera_optical_frame
+inputs:
+  rgb: /wrist_camera/image_raw
+  depth: /wrist_camera/depth
+  camera_info: /wrist_camera/camera_info
+  external_rgb: /external_camera/image_raw
+  joint_states: /joint_states
+  tf: /tf
+  tf_static: /tf_static
+  clock: /clock
+outputs:
+  detections: /vision/detections
+  point_camera: /vision/point_camera
+  point_base: /vision/point_base
+  markers: /vision/markers
+  cloud: /vision/cloud
+input_qos: best_effort_volatile_depth5
+synchronization: exact_RGB_Depth_stamp; capture_time_TF
+depth: 32FC1_optical_axis_Z_meters

@@ -1,0 +1,36 @@
+{
+  "trial": "trial08-sdk-stored07",
+  "slot": 7,
+  "success": true,
+  "window": "All acquired feedback from request, including initial posture adjustment",
+  "axes": {
+    "0x02": {
+      "samples": 27539,
+      "duration_s": 27.537997199,
+      "range_deg": [
+        -117.68553909753204,
+        117.68553909753204
+      ],
+      "rmse_including_initial_adjustment_deg": 1.5669001228038308,
+      "peak_error_deg": 2.979380809595395,
+      "peak_current_a": 0.5660000000000001,
+      "fault_rows": 0,
+      "invalid_rows": 0,
+      "wkc_not_3_rows": 0
+    },
+    "0x04": {
+      "samples": 27539,
+      "duration_s": 27.537997199,
+      "range_deg": [
+        -55.204484872251136,
+        56.26445851445083
+      ],
+      "rmse_including_initial_adjustment_deg": 3.1419410414325966,
+      "peak_error_deg": 4.8414976308935,
+      "peak_current_a": 0.626,
+      "fault_rows": 0,
+      "invalid_rows": 0,
+      "wkc_not_3_rows": 0
+    }
+  }
+}
